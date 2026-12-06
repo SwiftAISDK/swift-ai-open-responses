@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-open-responses",
-  "version": "1.1.4",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.2.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.6.0"
     },
     {
       "package": "swift-ai-openai",
-      "from": "1.1.0"
+      "from": "1.5.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/open-responses 2.0.89 to 2.0.91. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Review declaration and dependency changes and align the native request identity. Resolve through OpenAI 1.5.0 so Core selects an OpenAI Compatible release with the public image model conformance. Upstream evidence reviewed against @ai-sdk/open-responses 2.0.94.",
+      "compatibility": "Existing public Swift API with an updated dependency range that builds with the current Core image model protocol. Minimums increase for swift-ai-core 1.2.0 to 1.6.0, swift-ai-openai 1.1.0 to 1.5.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-open-responses",
   "upstream": [
     {
       "name": "@ai-sdk/open-responses",
-      "reviewedVersion": "2.0.91",
+      "reviewedVersion": "2.0.94",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.openResponses`, `ResponsesRequestMode.openResponses`, `OpenResponsesTools`, `ResponsesEndpointTests.swift`, `OpenAIResponsesMessageConversionTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.openResponses`, `ResponsesRequestMode.openResponses`, `OpenResponsesTools`, `ResponsesEndpointTests.swift`, `OpenAIResponsesMessageConversionTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-jwMoA13yHe7MLPDJ3xpqyhMkWp8YSOkY+CCMUNnlCa+IMU2mb7372G1SywTKiIt57BK6o2hPGwQ9R+znHroMpA==",
-      "sourceRef": "npm:@ai-sdk/open-responses@2.0.91",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-r/ou4mnyx6+DRAwinDGNgtlu0VYeAvYf032jZIMNK1EQ5+W5wCK0IxGmzzJNH6n4yZrSpK3QgixJrDZYOq1Gig==",
+      "sourceRef": "npm:@ai-sdk/open-responses@2.0.94",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -69,7 +69,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-open-responses/Sources/SwiftAIOpenResponses/OpenResponsesProvider.swift",
-      "sha256": "4ec8752ce4ef34af12b819223189f97205c2d0a3a9e2a92005a838cc28f89fb8"
+      "sha256": "e1613ea57815b4e33d32e6fe1412703e5d4cc3926df45fc438663fd81352b009"
     },
     {
       "canonicalPath": "Packages/swift-ai-open-responses/Tests/SwiftAIOpenResponsesTests/FixtureDownloadTransport.swift",

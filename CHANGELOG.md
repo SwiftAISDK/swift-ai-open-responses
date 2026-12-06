@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.4
+## 1.2.0
 
-- Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/open-responses 2.0.89 to 2.0.91. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
-  Compatibility: Source-compatible request identity refresh.
+- Review declaration and dependency changes and align the native request identity. Resolve through OpenAI 1.5.0 so Core selects an OpenAI Compatible release with the public image model conformance. Upstream evidence reviewed against @ai-sdk/open-responses 2.0.94.
+  Compatibility: Existing public Swift API with an updated dependency range that builds with the current Core image model protocol. Minimums increase for swift-ai-core 1.2.0 to 1.6.0, swift-ai-openai 1.1.0 to 1.5.0.

@@ -1,5 +1,5 @@
 <!-- Generated distribution; edit the canonical repository. -->
-# swift-ai-open-responses 1.1.4
+# swift-ai-open-responses 1.2.0
 
 Independent Swift-native port of Vercel AI SDK. Source and upstream dispositions are in PROVENANCE.json and Porting/.
 
@@ -8,7 +8,7 @@ Independent Swift-native port of Vercel AI SDK. Source and upstream dispositions
 Add this package to your SwiftPM dependencies:
 
 ```swift
-.package(url: "https://github.com/SwiftAISDK/swift-ai-open-responses.git", from: "1.1.4")
+.package(url: "https://github.com/SwiftAISDK/swift-ai-open-responses.git", from: "1.2.0")
 ```
 
 Products: `SwiftAIOpenResponses`.
