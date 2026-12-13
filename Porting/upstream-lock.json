@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/open-responses",
-      "reviewedVersion": "2.0.94",
+      "reviewedVersion": "2.0.99",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.openResponses`, `ResponsesRequestMode.openResponses`, `OpenResponsesTools`, `ResponsesEndpointTests.swift`, `OpenAIResponsesMessageConversionTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.openResponses`, `ResponsesRequestMode.openResponses`, `OpenResponsesTools`, `ResponsesEndpointTests.swift`, `OpenAIResponsesMessageConversionTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-r/ou4mnyx6+DRAwinDGNgtlu0VYeAvYf032jZIMNK1EQ5+W5wCK0IxGmzzJNH6n4yZrSpK3QgixJrDZYOq1Gig==",
-      "sourceRef": "npm:@ai-sdk/open-responses@2.0.94",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-aERtBAg8t8pyJvv8l4Ov9BcMhOpb9FrEJ93S4ongobox+X1cHBi372HQnehI8JNZ6KPID+dgxZM6MpFjcJXZPA==",
+      "sourceRef": "npm:@ai-sdk/open-responses@2.0.99",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Tree-shakeable Zod imports and type inference preserve the provider schemas and wire behavior. Refresh the @ai-sdk/open-responses request identity to 2.0.99."
     }
   ]
 }
