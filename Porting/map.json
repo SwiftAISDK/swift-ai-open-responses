@@ -31,7 +31,8 @@
       "Tests/SwiftAIOpenResponsesTests/OpenResponsesUpstreamParity20260817Tests.swift",
       "Tests/SwiftAIOpenResponsesTests/TestSupport.swift",
       "Tests/SwiftAIOpenResponsesTests/Weekly20261101CredentialsTests.swift",
-      "Tests/SwiftAIOpenResponsesTests/Weekly20261108OpenResponsesTests.swift"
+      "Tests/SwiftAIOpenResponsesTests/Weekly20261108OpenResponsesTests.swift",
+      "Tests/SwiftAIOpenResponsesTests/OpenResponsesExtensionTests.swift"
     ],
     "resources": []
   },

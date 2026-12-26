@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.1
+## 1.3.0
 
-- Refresh the @ai-sdk/open-responses request identity to 2.0.99.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Register Open Responses extension codecs for generation, streaming and replay.
+  Compatibility: Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0.
